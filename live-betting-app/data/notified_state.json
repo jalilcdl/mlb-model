@@ -2310,5 +2310,57 @@
   "cfb:401866474": {
     "pick_team": "Ball State Cardinals",
     "last_notified_ts": 1795887769.8510249
+  },
+  "cfb:401858317": {
+    "pick_team": "Virginia Cavaliers",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401856760": {
+    "pick_team": "Georgia Bulldogs",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401856876": {
+    "pick_team": "BYU Cougars",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401858312": {
+    "pick_team": "Wake Forest Demon Deacons",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401858316": {
+    "pick_team": "SMU Mustangs",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401858539": {
+    "pick_team": "Maryland Terrapins",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401858543": {
+    "pick_team": "USC Trojans",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401862839": {
+    "pick_team": "Tulane Green Wave",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401864550": {
+    "pick_team": "Northern Illinois Huskies",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401871062": {
+    "pick_team": "Jacksonville State Gamecocks",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401862843": {
+    "pick_team": "North Texas Mean Green",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401856763": {
+    "pick_team": "Missouri Tigers",
+    "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401858542": {
+    "pick_team": "Rutgers Scarlet Knights",
+    "last_notified_ts": 1795906672.671089
   }
 }
