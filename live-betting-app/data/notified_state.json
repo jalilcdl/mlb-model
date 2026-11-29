@@ -2362,5 +2362,29 @@
   "cfb:401858542": {
     "pick_team": "Rutgers Scarlet Knights",
     "last_notified_ts": 1795906672.671089
+  },
+  "cfb:401856757": {
+    "pick_team": "Auburn Tigers",
+    "last_notified_ts": 1795923535.1364827
+  },
+  "cfb:401858315": {
+    "pick_team": "California Golden Bears",
+    "last_notified_ts": 1795923535.1364827
+  },
+  "cfb:401858541": {
+    "pick_team": "Washington Huskies",
+    "last_notified_ts": 1795923535.1364827
+  },
+  "cfb:401856873": {
+    "pick_team": "Arizona Wildcats",
+    "last_notified_ts": 1795923535.1364827
+  },
+  "cfb:401864548": {
+    "pick_team": "UNLV Rebels",
+    "last_notified_ts": 1795923535.1364827
+  },
+  "cfb:401860927": {
+    "pick_team": "Oregon State Beavers",
+    "last_notified_ts": 1795923535.1364827
   }
 }
