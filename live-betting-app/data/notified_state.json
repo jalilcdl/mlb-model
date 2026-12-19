@@ -2390,5 +2390,9 @@
   "cfb:401874295": {
     "pick_team": "BYU Cougars",
     "last_notified_ts": 1797648037.409578
+  },
+  "cfb:401874296": {
+    "pick_team": "Iowa Hawkeyes",
+    "last_notified_ts": 1797706413.0917647
   }
 }
