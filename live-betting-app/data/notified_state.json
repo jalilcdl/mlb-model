@@ -2386,5 +2386,9 @@
   "cfb:401860927": {
     "pick_team": "Oregon State Beavers",
     "last_notified_ts": 1795923535.1364827
+  },
+  "cfb:401874295": {
+    "pick_team": "BYU Cougars",
+    "last_notified_ts": 1797648037.409578
   }
 }
