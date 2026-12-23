@@ -2394,5 +2394,9 @@
   "cfb:401874296": {
     "pick_team": "Iowa Hawkeyes",
     "last_notified_ts": 1797706413.0917647
+  },
+  "cfb:401874410": {
+    "pick_team": "Georgia Southern Eagles",
+    "last_notified_ts": 1797989018.683671
   }
 }
