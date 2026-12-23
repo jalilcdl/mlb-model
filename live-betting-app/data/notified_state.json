@@ -2398,5 +2398,9 @@
   "cfb:401874410": {
     "pick_team": "Georgia Southern Eagles",
     "last_notified_ts": 1797989018.683671
+  },
+  "cfb:401874412": {
+    "pick_team": "Louisiana Ragin' Cajuns",
+    "last_notified_ts": 1798058755.764813
   }
 }
