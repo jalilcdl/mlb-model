@@ -2402,5 +2402,9 @@
   "cfb:401874412": {
     "pick_team": "Louisiana Ragin' Cajuns",
     "last_notified_ts": 1798058755.764813
+  },
+  "cfb:401874418": {
+    "pick_team": "James Madison Dukes",
+    "last_notified_ts": 1798322742.8938143
   }
 }
